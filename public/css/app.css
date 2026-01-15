@@ -1,0 +1,49 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: black;
+
+}
+
+
+.xox{
+    display: grid;
+    grid-template-columns:repeat(3,100px) ;
+    grid-template-rows: repeat(3,100px);
+    border: 2px solid black;
+    gap :20px ;
+    
+    
+}
+.xox div{
+    width: 100px;
+    height: 100px;
+    background-color: white;
+}
+
+.xox div:hover{
+    /* background-color:blue; */
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset;;
+}
+
+button{
+    color: white;
+    background-color: blue;
+   position: relative;
+   right: 200px;
+   Top:200px;
+   padding: 10px 30px;
+   border-radius:50% ;
+   box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset;
+
+  
+    
+}
+
+
+
+
+
+ 
